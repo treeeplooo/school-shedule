@@ -47,7 +47,7 @@ except Exception:  # pragma: no cover - запасной вариант
 
 BASE_URL = "https://raspisanie.nikasoft.ru"
 DEFAULT_SCHOOL = "43205143"   # МАОУ СОШ № 40 (Новороссийск)
-DEFAULT_CLASS = "9а"           # в данных: "036":"9а"
+DEFAULT_CLASS = "9б"           # в данных: "036":"9а"
 
 
 # --------------------------------------------------------------------------- #
