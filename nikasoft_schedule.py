@@ -10,7 +10,7 @@
            GET https://raspisanie.nikasoft.ru/check/<school>.html  -> "<id>_<timestamp>.js"
            GET https://raspisanie.nikasoft.ru/static/public/<id>.js -> var NIKA={...}
   2. Достаёт JSON из "var NIKA = {...}".
-  3. Выбирает расписание для класса (по умолчанию 9а = "036") на нужный день:
+  3. Выбирает расписание для класса (по умолчанию 9б = "036") на нужный день:
        - по умолчанию "сегодня", но с учётом Europe/Moscow:
          после 15:00 или в воскресенье — следующий учебный день (пн-сб);
        - либо явная дата --date YYYY-MM-DD.
@@ -21,7 +21,7 @@
        "1. 08:00-08:40 | Алгебра (каб. 204)".
 
 Запуск:
-  python -I nikasoft_schedule.py [--school 43205143] [--class 9а]
+  python -I nikasoft_schedule.py [--school 43205143] [--class 9б]
          [--date 2026-12-12] [--file path/to/data.js] [--out schedule.json]
          [--show-cancelled]
 
@@ -46,8 +46,7 @@ except Exception:  # pragma: no cover - запасной вариант
 
 
 BASE_URL = "https://raspisanie.nikasoft.ru"
-DEFAULT_SCHOOL = "43205143"   # МАОУ СОШ № 40 (Новороссийск)
-DEFAULT_CLASS = "9б"           # в данных: "036":"9а"
+DEFAULT_SCHOOL = "43205143"   # МАОУ СОШ № 40 (Новороссийск) DEFAULT_CLASS = "9б"           # в данных: "036":"9а"
 
 
 # --------------------------------------------------------------------------- #
