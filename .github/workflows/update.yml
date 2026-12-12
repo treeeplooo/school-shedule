@@ -27,7 +27,7 @@ jobs:
           pip install requests
 
       - name: Generate schedule
-        run: python nikasoft_schedule.py --class 9а
+        run: python nikasoft_schedule.py --class 9б
 
       - name: Commit and push if changed
         env:
