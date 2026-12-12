@@ -274,7 +274,7 @@ def build_day_schedule(nika: dict, class_id: str, day: date):
 def main():
     ap = argparse.ArgumentParser(description="Парсер расписания НИКА-Софт")
     ap.add_argument("--school", default=DEFAULT_SCHOOL, help="id школы (для check-эндпоинта)")
-    ap.add_argument("--class", dest="class_id", default=DEFAULT_CLASS,
+    ap.add_argument("--class", dest="class_id", default="9б",
                     help="класс (по умолчанию 9а)")
     ap.add_argument("--date", default=None, help="дата YYYY-MM-DD (по умолчанию: авто по Москве)")
     ap.add_argument("--file", default=None, help="локальный файл данных вместо скачивания")
